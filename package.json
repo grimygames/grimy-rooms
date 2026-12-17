@@ -1,0 +1,19 @@
+{
+  "name": "grimy-rooms",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:mobile": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "phaser": "^4.3.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
